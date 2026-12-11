@@ -4,3 +4,5 @@ __pycache__/
 data/output/
 data/.cache/
 *.csv
+connections.toml
+*.p8
