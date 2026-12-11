@@ -1,0 +1,2 @@
+streamlit>=1.68
+snowflake-connector-python>=5.4
